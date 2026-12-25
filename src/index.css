@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Kanit", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-olive: #242B20;
+  --color-olive-secondary: #343D2C;
+  --color-olive-dark: #191F17;
+  --color-sage: #A9B59A;
+  --color-cream: #E9E8D9;
+  --color-offwhite: #F5F3E9;
+  --color-muted: #C4C9B8;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #242B20;
+    color: #E9E8D9;
+    font-family: "Kanit", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #242B20;
+    color: #E9E8D9;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: #A9B59A;
+    color: #191F17;
+  }
+}
+
+.hero-heading {
+  background: linear-gradient(180deg, #A9B59A 0%, #F5F3E9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.contact-btn-gradient {
+  background: linear-gradient(123deg, #343D2C 0%, #89977B 52%, #A9B59A 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(245, 243, 233, 0.35),
+    inset 0 -2px 6px rgba(25, 31, 23, 0.38),
+    0 12px 30px rgba(15, 20, 14, 0.32);
+}
+
+.hero-portrait-mask {
+  mask-image: radial-gradient(ellipse 68% 82% at 50% 46%, #000 58%, rgba(0, 0, 0, 0.85) 72%, transparent 96%);
+  -webkit-mask-image: radial-gradient(ellipse 68% 82% at 50% 46%, #000 58%, rgba(0, 0, 0, 0.85) 72%, transparent 96%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
